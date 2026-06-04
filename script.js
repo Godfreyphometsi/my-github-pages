@@ -2,7 +2,7 @@ const poems = {
   Love: [
     {
       title: "Morning Letter",
-      author: "Poem House",
+      author: "GODFREY PHOMETSI",
       summary: "A gentle poem about everyday devotion.",
       body: `I left your name beside the cup,
 where steam made silver rings.
@@ -16,7 +16,7 @@ the lamp you leave nearby.`
     },
     {
       title: "Hands",
-      author: "Poem House",
+      author: "GODFREY PHOMETSI",
       summary: "A quiet portrait of trust.",
       body: `Your hands remember what I lose:
 the key, the road, the tune.
@@ -30,7 +30,7 @@ beneath the listening roof.`
     },
     {
       title: "Near",
-      author: "Poem House",
+      author: "GODFREY PHOMETSI",
       summary: "A short piece about closeness without noise.",
       body: `The world went on with all its bells,
 its engines, rain, and news.
@@ -46,7 +46,7 @@ and time sitting quietly.`
   Hope: [
     {
       title: "Small Green Fire",
-      author: "Poem House",
+      author: "GODFREY PHOMETSI",
       summary: "Hope as a stubborn, living spark.",
       body: `Under the stone, a root keeps count
 of every drop of rain.
@@ -60,7 +60,7 @@ a room of living fire.`
     },
     {
       title: "After Rain",
-      author: "Poem House",
+      author: "GODFREY PHOMETSI",
       summary: "A poem for starting again.",
       body: `The street is washed. The gutters hum.
 Clouds loosen into blue.
@@ -74,7 +74,7 @@ but walking out again.`
     },
     {
       title: "Lantern Lesson",
-      author: "Poem House",
+      author: "GODFREY PHOMETSI",
       summary: "A reminder that light can travel.",
       body: `A lantern does not own the road
 or promise there is no night.
@@ -90,7 +90,7 @@ but dawn knows every name.`
   Pain: [
     {
       title: "Blue Room",
-      author: "Poem House",
+      author: "GODFREY PHOMETSI",
       summary: "A tender look at grief and stillness.",
       body: `I keep the chair where silence sat
 and spoke with folded hands.
@@ -103,7 +103,7 @@ and leave through my own door.`
     },
     {
       title: "Bruise Map",
-      author: "Poem House",
+      author: "GODFREY PHOMETSI",
       summary: "A poem about survival in the body.",
       body: `The body keeps a private map
 of storms that crossed the skin.
@@ -117,7 +117,7 @@ I am the one who came.`
     },
     {
       title: "Unsent",
-      author: "Poem House",
+      author: "GODFREY PHOMETSI",
       summary: "For words that have nowhere to land.",
       body: `I wrote a sentence made of salt
 and sealed it with my teeth.
@@ -133,7 +133,7 @@ can teach the heart to grow.`
   Regret: [
     {
       title: "The Door I Closed",
-      author: "Poem House",
+      author: "GODFREY PHOMETSI",
       summary: "A reflection on missed chances.",
       body: `The door I closed still knows my hand.
 It keeps the print of me.
@@ -147,7 +147,7 @@ and enter cleanly through.`
     },
     {
       title: "Late Reply",
-      author: "Poem House",
+      author: "GODFREY PHOMETSI",
       summary: "A poem about what was left unsaid.",
       body: `Your message waited like a cup
 gone cold beside the bed.
@@ -161,7 +161,7 @@ a bell without a chime.`
     },
     {
       title: "Ashes Learn",
-      author: "Poem House",
+      author: "GODFREY PHOMETSI",
       summary: "A closing poem about remorse and repair.",
       body: `I burned the bridge with shaking hands,
 then mourned the missing road.
