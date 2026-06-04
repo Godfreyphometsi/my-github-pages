@@ -1,94 +1,57 @@
-<!DOCTYPE html>
-
+<!doctype html>
 <html lang="en">
-
-<head>
-
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device width", initial-scale="1.0"> 
-    <title>My First Github Page</title>
-    <!--Bootstrap CSS-->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-    <!--Custom CSS-->
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Poem House | Login</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
-    
-
-</head>
-
-<body>
-
-
-    <header>
-
-        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
-            <div class="container">
-                <a class="navbar-brand" href="index.html">My Website</a>
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
-                <div class="collapse navbar-collapse" id="navbarNav">
-                    <ul class="navbar-nav">
-                        <li class="nav-item">
-                            <a class="nav-link" href="index.html">Home</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="about.html">About</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="contact.html">Contact</a>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-        </nav>
-    
-    </header>
-
-
-
-    <main class="container my-5">
-        
-        <div class="row">
-            <div class="col-md-8">
-                <h2>Welcome to My Website</h2>
-                <p>This is a simple webpage hosted on Github Pages.</p>
-                <p>Here's a picture of a cute cat:</p>
-                <img src="https://placecats.com/2000/700" alt="A cute kitten" class="img-fluid rounded">
-                <p class="mt-3">Visit<a href="https://github.com" class="btn btn-primary">Github</a>to learn more about coding.</p>
-           
-            </div>
-            <div class="col-md-4">
-                <div class="card">
-                    <div class="card-body">
-                        <h5 class="card-title">Did You Know?</h5>
-                        <p class="card-text">Github Pages is a free service to host static websites directly from your Github repository.</p>
-                    </div>
-                </div>
-            </div>
+  </head>
+  <body class="auth-page">
+    <main class="auth-shell container-fluid min-vh-100">
+      <section class="row min-vh-100">
+        <div class="col-lg-7 auth-art d-none d-lg-flex">
+          <div class="auth-art-content">
+            <p class="section-kicker">Poem House</p>
+            <h1>Find the poem that matches the weather inside you.</h1>
+            <p>Browse Love, Hope, Pain, and Regret in a quiet, responsive reading room.</p>
+          </div>
         </div>
 
+        <div class="col-12 col-lg-5 auth-panel">
+          <div class="auth-card">
+            <a class="brand-mark" href="index.html" aria-label="Poem House home">
+              <span>PH</span>
+              <strong>Poem House</strong>
+            </a>
+            <h2>Welcome back</h2>
+            <p class="text-secondary">Log in to continue to the poem library.</p>
+
+            <form id="loginForm" class="needs-validation" novalidate>
+              <div class="mb-3">
+                <label for="loginEmail" class="form-label">Email address</label>
+                <input type="email" class="form-control" id="loginEmail" autocomplete="email" required>
+                <div class="invalid-feedback">Please enter a valid email address.</div>
+              </div>
+              <div class="mb-3">
+                <label for="loginPassword" class="form-label">Password</label>
+                <input type="password" class="form-control" id="loginPassword" autocomplete="current-password" minlength="6" required>
+                <div class="invalid-feedback">Password must be at least 6 characters.</div>
+              </div>
+              <button type="submit" class="btn btn-ink w-100">Log in</button>
+              <div id="loginMessage" class="form-message" role="status" aria-live="polite"></div>
+            </form>
+
+            <p class="auth-switch">
+              Don't have an account?
+              <a href="signup.html">Create one</a>
+            </p>
+          </div>
+        </div>
+      </section>
     </main>
 
-    
-
-
-
-
-    <footer>
-        <p>&copy; 2026 Godfrey Phometsi</p>
-
-    </footer>
-
-    <!--Bootstrap JS and dependencies-->
-    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js">
-
-    </script>
-
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.min.js"></script>
-
-      
-</body>
-
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+  </body>
 </html>
-
-
